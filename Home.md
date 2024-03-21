@@ -9,7 +9,7 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 * [Hallway++](https://shadowcat.co.uk/blog/matt-s-trout/hwppna-2013/)
 * [[Hackathons|Hackathons]]
 * [[Local Restaurants|Local-Restaurants]]
-* [[Fun Things to do in Toronto|Toronto-Activities]]
+* [[Fun Things to do in Vegas|Vegas-Activities]]
 * [[Family Night|Family-Night]]
 
 ## BOFs

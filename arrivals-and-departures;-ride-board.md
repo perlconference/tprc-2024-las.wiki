@@ -1,10 +1,14 @@
 
 # Arrivals
 
+## Friday June 21
+
+* 21:07 PHL->LAS - [R Geoffrey Avery](/rgeoffrey) AA-655
+
 ## Saturday June 22
 
 ## Sunday June 23
-* 10:53AM IAH->LAS - [Todd Rinaldo](/toddr) UA-2010
+* 10:53 IAH->LAS - [Todd Rinaldo](/toddr) UA-2010
 
 ## Monday June 24
 
@@ -13,4 +17,5 @@
 ## Thursday June 27
 
 ## Friday June 28
-* 6:56PM LAS->IAH - [Todd Rinaldo](/toddr) UA-2678
+* 18:56 LAS->IAH - [Todd Rinaldo](/toddr) UA-2678
+* 23:09 LAS->PHL - [R Geoffrey Avery](/rgeoffrey) AA-1496 

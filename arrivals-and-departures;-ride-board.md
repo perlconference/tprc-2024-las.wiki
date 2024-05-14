@@ -12,6 +12,8 @@
 
 ## Monday June 24
 
+* 10:27 YYZ->LAS - [Ingy döt Net](/ingydotnet)
+
 # Departures
 
 ## Thursday June 27

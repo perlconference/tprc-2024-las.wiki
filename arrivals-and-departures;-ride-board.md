@@ -20,6 +20,6 @@
 ## Thursday June 27
 
 ## Friday June 28
-* 08:30 LAS->PHL - [Walt Mankowski](/waltman) AA-655
+* 08:30 LAS->PHL - [Walt Mankowski](/waltman) AA-437
 * 18:56 LAS->IAH - [Todd Rinaldo](/toddr) UA-2678
 * 23:09 LAS->PHL - [R Geoffrey Avery](/rgeoffrey) AA-1496 

@@ -9,6 +9,7 @@
 
 ## Sunday June 23
 * 10:53 IAH->LAS - [Todd Rinaldo](/toddr) UA-2010
+* 18:41 PHL->LAS - [Walt Mankowski](/waltman) AA-655
 
 ## Monday June 24
 
@@ -19,5 +20,6 @@
 ## Thursday June 27
 
 ## Friday June 28
+* 08:30 LAS->PHL - [Walt Mankowski](/waltman) AA-655
 * 18:56 LAS->IAH - [Todd Rinaldo](/toddr) UA-2678
 * 23:09 LAS->PHL - [R Geoffrey Avery](/rgeoffrey) AA-1496 

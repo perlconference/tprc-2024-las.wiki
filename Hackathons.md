@@ -1,0 +1,1 @@
+The hackathon room is in Apollo 8. It will be available Monday through Friday any time the conference is in session.

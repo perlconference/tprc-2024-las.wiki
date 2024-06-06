@@ -14,11 +14,11 @@ Return to [Main Page](https://github.com/perlconference/tprc-2024-las/wiki)
 
 **Q: Will food be served during the conference?**
 
-**A:** Yes! Tuesday and Thursday will include a continental breakfast, lunch, and two snack breaks. Wednesday will include a breakfast buffet and dinner at Tournament of Kings, as well as two snack breaks. (See more below). No dinner will be provided Tuesday or Thursday, and no lunch will be provided Wednesday. Check the [Local Restaurants] page for more info on restaurants near the conference venue.
+**A:** Yes! Tuesday and Thursday will include a continental breakfast, lunch, and two snack breaks. Wednesday will include a breakfast buffet and dinner at Tournament of Kings, as well as two snack breaks. (See more below). No dinner will be provided Tuesday or Thursday, and no lunch will be provided Wednesday. Check the [[Local Restaurants]] page for more info on restaurants near the conference venue.
 
 **Q: What's going on Monday night (Arrival)**
 
-**A:** Arrival Dinners are going on Monday night. These are planned by attendees at nearby restaurants. The most popular get-together is usually the [Arrival Dinner] 
+**A:** Arrival Dinners are going on Monday night. These are planned by attendees at nearby restaurants. The most popular get-together is usually the [[Arrival Dinner]] 
 
 **Q: What's going on Tuesday night?**
 

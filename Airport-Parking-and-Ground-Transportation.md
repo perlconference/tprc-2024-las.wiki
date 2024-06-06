@@ -7,3 +7,5 @@ The Alexis Park is [about 2 miles / 3 km](https://www.google.com/maps/dir/Alexis
 Rideshares are common and popular in Las Vegas. Taxis also exist but are less common and usually used for transportation to and from hotels.
 
 The conference dinner will have a shuttle bus available. Please see [the schedule](https://tprc2024.sched.com/) for more information.
+
+You can rent a car and park it for free at the Alexis Park. However, many casinos now charge you to park if you drive to them. Unless you're doing a significant amount of sightseeing, a car probably isn't cost effective.

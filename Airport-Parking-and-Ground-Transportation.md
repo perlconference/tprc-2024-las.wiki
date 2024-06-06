@@ -1,4 +1,4 @@
-The main airport serving Las Vegas is Harry Reid International Airport (KLAS), formerly McCarran International Airport. If you see signs saying "McCarran", it's the same airport. The new name has only been official since January 2022, so not all signs have been updated.
+The main airport serving Las Vegas is Harry Reid International Airport (LAS), formerly McCarran International Airport. If you see signs saying "McCarran", it's the same airport. The new name has only been official since January 2022, so not all signs have been updated.
 
 [Parking at Harry Reid International Airport](https://www.harryreidairport.com/Parking)
 

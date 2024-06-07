@@ -16,7 +16,7 @@ More TBA, but since this is our very First Convention we will be:
 
 **Who**
 
-Anyone of good will is welcome to observe, this is not a closed meeting nor do we operate behind close doors. Only members in good standing may vote on business items and in elections. All past meeting minutes are available [here](https://gitlab.com/scienceperl/science-perl-committee/-/tree/main/meetings).
+Anyone of good will is welcome to observe, this is not a closed meeting nor do we operate behind close doors. However, only members in good standing may vote on business items and in elections. All past meeting minutes are available [here](https://gitlab.com/scienceperl/science-perl-committee/-/tree/main/meetings).
 
 **Membership**
 

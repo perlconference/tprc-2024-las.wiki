@@ -14,7 +14,9 @@ More TBA, but since this is our very First Convention we will be:
 * electing the 2024-2025 Executive Board
 * attending to other business
 
-**Who**
+**Who Are We**
+
+The Science Perl Committee is one of 3 committees chartered by Perl Community (https://perlcommunity.org/index.html). We are the most visible committee because we have worked successfully this year with the TPRC Planning Committee (of the TPRF) to bring a new track to the Perl Conference that focuses on scientific and STEM applications where Perl has played a significant role.
 
 Anyone of good will is welcome to attend and observe, this is not a closed meeting nor do we operate behind close doors. However, only members (see below) in good standing may vote on business items and in elections. All past meeting minutes are available [here](https://gitlab.com/scienceperl/science-perl-committee/-/tree/main/meetings).
 

@@ -24,6 +24,8 @@ The Science Perl Committee is one of 3 committees chartered by Perl Community (h
 
 Anyone of good will is welcome to attend and observe, this is not a closed meeting nor do we operate behind close doors. However, only members (see below) in good standing may vote on business items and in elections. All past meeting minutes are available [here](https://gitlab.com/scienceperl/science-perl-committee/-/tree/main/meetings).
 
+**Science Track Talks brought to you by the Science Perl Committee**
+
 * [https://tprc2024.sched.com/event/1eM5V/structure-based-structuring-of-unstructured-data](https://tprc2024.sched.com/event/1eM5V/structure-based-structuring-of-unstructured-data)
 * [https://tprc2024.sched.com/event/1eCz0/perl-cross-compiler-for-microcontrollers](https://tprc2024.sched.com/event/1eCz0/perl-cross-compiler-for-microcontrollers?)
 * [https://tprc2024.sched.com/event/1eCzM/asgs-a-real-time-operational-storm-surge-forecasting-framework](https://tprc2024.sched.com/event/1eCzM/asgs-a-real-time-operational-storm-surge-forecasting-framework)

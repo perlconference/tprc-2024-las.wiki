@@ -24,6 +24,15 @@ The Science Perl Committee is one of 3 committees chartered by Perl Community (h
 
 Anyone of good will is welcome to attend and observe, this is not a closed meeting nor do we operate behind close doors. However, only members (see below) in good standing may vote on business items and in elections. All past meeting minutes are available [here](https://gitlab.com/scienceperl/science-perl-committee/-/tree/main/meetings).
 
+* [https://tprc2024.sched.com/event/1eM5V/structure-based-structuring-of-unstructured-data?linkback=grid](https://tprc2024.sched.com/event/1eM5V/structure-based-structuring-of-unstructured-data?linkback=grid)
+* [https://tprc2024.sched.com/event/1eCz0/perl-cross-compiler-for-microcontrollers?linkback=grid](https://tprc2024.sched.com/event/1eCz0/perl-cross-compiler-for-microcontrollers?linkback=grid)
+* [https://tprc2024.sched.com/event/1eCzM/asgs-a-real-time-operational-storm-surge-forecasting-framework?linkback=grid](https://tprc2024.sched.com/event/1eCzM/asgs-a-real-time-operational-storm-surge-forecasting-framework?linkback=grid)
+* [https://tprc2024.sched.com/event/1eCzJ/enhancing-non-perl-bioinformatic-applications-with-perl?linkback=grid](https://tprc2024.sched.com/event/1eCzJ/enhancing-non-perl-bioinformatic-applications-with-perl?linkback=grid)
+* [https://tprc2024.sched.com/event/1eCz3/supporting-universal-dependencies-in-the-tree-editor-tred?linkback=grid](https://tprc2024.sched.com/event/1eCz3/supporting-universal-dependencies-in-the-tree-editor-tred?linkback=grid)
+* [https://tprc2024.sched.com/event/1eDrz/perlgpt-a-code-llama-llm-fine-tuned-for-perl?linkback=grid](https://tprc2024.sched.com/event/1eDrz/perlgpt-a-code-llama-llm-fine-tuned-for-perl?linkback=grid)
+* [https://tprc2024.sched.com/event/1eDs4/chemometrics-with-perl-pharmaceutical-applications?linkback=grid](https://tprc2024.sched.com/event/1eDs4/chemometrics-with-perl-pharmaceutical-applications?linkback=grid)
+* [https://tprc2024.sched.com/event/1eCzL/reasoning-about-the-rigor-of-perl-programs?linkback=grid](https://tprc2024.sched.com/event/1eCzL/reasoning-about-the-rigor-of-perl-programs?linkback=grid)
+
 **Membership**
 
 * [Current Members](https://gitlab.com/scienceperl/science-perl-committee/-/blob/main/members/membership_roster.md)

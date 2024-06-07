@@ -13,7 +13,7 @@ TBA
 **Membership**
 
 * [Current Members](https://gitlab.com/scienceperl/science-perl-committee/-/blob/main/members/membership_roster.md)
-* [Apply here](https://www.facebook.com/groups/scienceperl)
+* New Members [Apply Here](https://www.facebook.com/groups/scienceperl)
 
 For more information, please contact _Chairman_ Brett Estrade or _2nd Vice Chairman_ Will Braswell, science@perlcommunity.org.
 

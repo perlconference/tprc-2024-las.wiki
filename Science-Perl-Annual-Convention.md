@@ -26,14 +26,14 @@ Anyone of good will is welcome to attend and observe, this is not a closed meeti
 
 **Science Track Talks brought to you by the Science Perl Committee**
 
-* [https://tprc2024.sched.com/event/1eM5V/structure-based-structuring-of-unstructured-data](https://tprc2024.sched.com/event/1eM5V/structure-based-structuring-of-unstructured-data)
-* [https://tprc2024.sched.com/event/1eCz0/perl-cross-compiler-for-microcontrollers](https://tprc2024.sched.com/event/1eCz0/perl-cross-compiler-for-microcontrollers?)
-* [https://tprc2024.sched.com/event/1eCzM/asgs-a-real-time-operational-storm-surge-forecasting-framework](https://tprc2024.sched.com/event/1eCzM/asgs-a-real-time-operational-storm-surge-forecasting-framework)
-* [https://tprc2024.sched.com/event/1eCzJ/enhancing-non-perl-bioinformatic-applications-with-perl](https://tprc2024.sched.com/event/1eCzJ/enhancing-non-perl-bioinformatic-applications-with-perl)
-* [https://tprc2024.sched.com/event/1eCz3/supporting-universal-dependencies-in-the-tree-editor-tred](https://tprc2024.sched.com/event/1eCz3/supporting-universal-dependencies-in-the-tree-editor-tred)
-* [https://tprc2024.sched.com/event/1eDrz/perlgpt-a-code-llama-llm-fine-tuned-for-perl](https://tprc2024.sched.com/event/1eDrz/perlgpt-a-code-llama-llm-fine-tuned-for-perl)
-* [https://tprc2024.sched.com/event/1eDs4/chemometrics-with-perl-pharmaceutical-applications](https://tprc2024.sched.com/event/1eDs4/chemometrics-with-perl-pharmaceutical-applications)
-* [https://tprc2024.sched.com/event/1eCzL/reasoning-about-the-rigor-of-perl-programs](https://tprc2024.sched.com/event/1eCzL/reasoning-about-the-rigor-of-perl-programs)
+1. * [https://tprc2024.sched.com/event/1eM5V/structure-based-structuring-of-unstructured-data](https://tprc2024.sched.com/event/1eM5V/structure-based-structuring-of-unstructured-data)
+1. * [https://tprc2024.sched.com/event/1eCz0/perl-cross-compiler-for-microcontrollers](https://tprc2024.sched.com/event/1eCz0/perl-cross-compiler-for-microcontrollers?)
+1. * [https://tprc2024.sched.com/event/1eCzM/asgs-a-real-time-operational-storm-surge-forecasting-framework](https://tprc2024.sched.com/event/1eCzM/asgs-a-real-time-operational-storm-surge-forecasting-framework)
+1. * [https://tprc2024.sched.com/event/1eCzJ/enhancing-non-perl-bioinformatic-applications-with-perl](https://tprc2024.sched.com/event/1eCzJ/enhancing-non-perl-bioinformatic-applications-with-perl)
+1. * [https://tprc2024.sched.com/event/1eCz3/supporting-universal-dependencies-in-the-tree-editor-tred](https://tprc2024.sched.com/event/1eCz3/supporting-universal-dependencies-in-the-tree-editor-tred)
+1. * [https://tprc2024.sched.com/event/1eDrz/perlgpt-a-code-llama-llm-fine-tuned-for-perl](https://tprc2024.sched.com/event/1eDrz/perlgpt-a-code-llama-llm-fine-tuned-for-perl)
+1. * [https://tprc2024.sched.com/event/1eDs4/chemometrics-with-perl-pharmaceutical-applications](https://tprc2024.sched.com/event/1eDs4/chemometrics-with-perl-pharmaceutical-applications)
+1. * [https://tprc2024.sched.com/event/1eCzL/reasoning-about-the-rigor-of-perl-programs](https://tprc2024.sched.com/event/1eCzL/reasoning-about-the-rigor-of-perl-programs)
 
 **Membership**
 

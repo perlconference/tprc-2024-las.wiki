@@ -25,4 +25,4 @@ Anyone of good will is welcome to attend and observe, this is not a closed meeti
 
 For more information, please contact _Chairman_ Brett Estrade or _2nd Vice Chairman_ Will Braswell, science@perlcommunity.org.
 
-[back](https://github.com/perlconference/tprc-2024-las/wiki)
+[<< back to 2024 TPRC Main Index](https://github.com/perlconference/tprc-2024-las/wiki)

@@ -12,7 +12,7 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 * [[Fun Things to do in Vegas|Vegas-Activities]]
 * [[Family Night|Family-Night]]
 
-\*_ recently updated_
+\* recently updated
 
 ## BOFs
 

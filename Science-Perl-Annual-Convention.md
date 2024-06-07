@@ -9,6 +9,7 @@ It is a business meeting for all members in good standing to elect new officers 
 **Agenda**
 
 **Date: Tuesday, June 25. 7pm-9pm.**
+
 **Location: Alexis Park, rm: TBA**
 
 More TBA, but since this is our very First Convention we will be:

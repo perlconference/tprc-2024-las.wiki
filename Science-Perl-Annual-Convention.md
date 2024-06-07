@@ -8,7 +8,15 @@ It is a business meeting for all members in good standing to elect new officers 
 
 **Agenda**
 
-TBA
+More TBA, but since this is our very First Convention we will be:
+
+* approving our first set of By-Laws
+* electing the 2024-2025 Executive Board
+* attending to other business
+
+**Who**
+
+Anyone of good will is welcome to observe, this is not a closed meeting nor do we operate behind close doors. Only members in good standing may vote on business items and in elections. All past meeting minutes are available [here](https://gitlab.com/scienceperl/science-perl-committee/-/tree/main/meetings).
 
 **Membership**
 

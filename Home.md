@@ -12,8 +12,6 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 * [[Fun Things to do in Vegas|Vegas-Activities]]
 * [[Family Night|Family-Night]]
 
-\* recently updated
-
 ## BOFs
 
 BOF stands for Birds of a Feather. These are informal get-togethers planned by attendees and can be on any topic, technical or not. Just add a new page and describe your BOF. Make sure to say when and where you're meeting! And don't forget to email admin@perlconference.us if you want to be on the official schedule!
@@ -24,6 +22,8 @@ BOF stands for Birds of a Feather. These are informal get-togethers planned by a
 * [[Game Night]]
 * [[Ham Radio BOF]]
 * [[Neurodivergent BOF]]
+
+\* recently updated
 
 ## Pre-Conference Activities
 

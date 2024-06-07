@@ -10,6 +10,7 @@
 ## Sunday June 23
 * 10:53 IAH->LAS - [Todd Rinaldo](/toddr) UA-2010
 * 18:41 PHL->LAS - [Walt Mankowski](/waltman) AA-655
+* 22:46 JFK->LAS - [Dimitrios Kechagias](/dkechag) B6711
 
 ## Monday June 24
 

@@ -34,7 +34,7 @@ Return to [Main Page](https://github.com/perlconference/tprc-2024-las/wiki)
 
 **Q: Will there be a Bad movie night?**
 
-**A:** Bad movie night has not been planned.
+**A:** See [Bad Movie Night](/perlconference/tprc-2024-las/wiki/Bad-Movie-Night).
 
 **Q: Where can I get more information?**
 

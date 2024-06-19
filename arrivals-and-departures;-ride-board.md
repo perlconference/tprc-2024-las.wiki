@@ -11,6 +11,7 @@
 * 10:53 IAH->LAS - [Todd Rinaldo](/toddr) UA-2010
 * 16:03 ATL->LAS - [Bruce Gray](/Util) and [Sarah Gray](/Sarah-T-Gray) DL0659
 * 21:07 PHL->LAS - [Walt Mankowski](/waltman) AA-655
+* 22:09 JFK->LAS - [E. Choroba](/choroba) DL-381
 * 22:46 JFK->LAS - [Dimitrios Kechagias](/dkechag) B6711
 
 
@@ -28,6 +29,9 @@
 * 18:56 LAS->IAH - [Todd Rinaldo](/toddr) UA-2678
 * 22:15 LAS->BOS - [Mark Tyrrell](/tyrrminal) DL-373
 * 23:09 LAS->PHL - [R Geoffrey Avery](/rgeoffrey) AA-1496 
+
+## Saturday June 29
+* 16:10 LAS->AMS - [E. Choroba](/choroba) DL-9670
 
 ## Tuesday July 2
 * 10:59 LAS->ATL - [Bruce Gray](/Util) and [Sarah Gray](/Sarah-T-Gray) DL0777

@@ -19,6 +19,7 @@
 
 * 10:05 BOS->LAS - [Mark Tyrrell](/tyrrminal) DL-497
 * 10:27 YYZ->LAS - [Ingy döt Net](/ingydotnet)
+* 14:11 JFK->LAS - [Matthew Persico](/matthewpersico) DL0807
 
 # Departures
 
@@ -26,6 +27,7 @@
 
 ## Friday June 28
 * 08:30 LAS->PHL - [Walt Mankowski](/waltman) AA-437
+* 09:25 LAS->JFK - [Matthew Persico](/matthewpersico) DL0333
 * 18:56 LAS->IAH - [Todd Rinaldo](/toddr) UA-2678
 * 22:15 LAS->BOS - [Mark Tyrrell](/tyrrminal) DL-373
 * 23:09 LAS->PHL - [R Geoffrey Avery](/rgeoffrey) AA-1496 

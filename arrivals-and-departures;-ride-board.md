@@ -12,7 +12,6 @@
 * 16:03 ATL->LAS - [Bruce Gray](/Util) and [Sarah Gray](/Sarah-T-Gray) DL0659
 * 21:07 PHL->LAS - [Walt Mankowski](/waltman) AA-655
 * 22:09 JFK->LAS - [E. Choroba](/choroba) DL-381
-* 22:46 JFK->LAS - [Dimitrios Kechagias](/dkechag) B6711
 
 
 ## Monday June 24
@@ -22,6 +21,7 @@
 * 13:30 RDM->LAS - [Gene Boggs](/ology)
 * 14:11 JFK->LAS - [Matthew Persico](/matthewpersico) DL0807
 * 14:20 PGV->CLT->LAS - [Jason Crome](/cromedome) AA-2619
+* 18:55 MAN->ATL->LAS - [Dimitrios Kechagias](/dkechag) DL0711
 
 # Departures
 
@@ -35,6 +35,7 @@
 * 18:56 LAS->IAH - [Todd Rinaldo](/toddr) UA-2678
 * 22:15 LAS->BOS - [Mark Tyrrell](/tyrrminal) DL-373
 * 23:09 LAS->PHL - [R Geoffrey Avery](/rgeoffrey) AA-1496 
+* 23:59 LAS->ATL->MAN - [Dimitrios Kechagias](/dkechag) B60948
 
 ## Saturday June 29
 * 16:10 LAS->AMS - [E. Choroba](/choroba) DL-9670

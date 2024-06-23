@@ -21,12 +21,14 @@
 * 10:27 YYZ->LAS - [Ingy döt Net](/ingydotnet)
 * 13:30 RDM->LAS - [Gene Boggs](/ology)
 * 14:11 JFK->LAS - [Matthew Persico](/matthewpersico) DL0807
+* 14:20 PGV->CLT->LAS - [Jason Crome](/cromedome) AA-2619
 
 # Departures
 
 ## Thursday June 27
 
 ## Friday June 28
+* 06:00 LAS->CLT->PGV - [Jason Crome](/cromedome) AA-1665 
 * 08:30 LAS->PHL - [Walt Mankowski](/waltman) AA-437
 * 09:25 LAS->JFK - [Matthew Persico](/matthewpersico) DL0333
 * 10:10 LAS->RDM - [Gene Boggs](/ology)

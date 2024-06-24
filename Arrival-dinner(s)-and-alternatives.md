@@ -18,10 +18,13 @@ B. Research a good place, contact them for availability, and list the info below
 
 
 # Thai
-From Bob K at 9PM Sunday:  
-[Lotus of Siam](https://www.lotusofsiamlv.com/) is a well regarded Thai restaurant a short distance from the hotel.  They can accommodate vegetarian, vegan, and other dietary restrictions.  
-Let's have our arrival dinner there.  
-Let's plan to meet at the hotel lobby at 6 PM on Monday evening, and coordinate rides (via car or taxi/Lyft/Uber) to the restaurant.  
+From Bob K at 9PM Sunday:
+
+[Lotus of Siam](https://www.lotusofsiamlv.com/) is a well regarded Thai restaurant a short distance from the hotel.  They can accommodate vegetarian, vegan, and other dietary restrictions.  Let's have our arrival dinner there.
+  
+Let's plan to meet at the hotel lobby at 6 PM on Monday evening, and coordinate rides (via car or taxi/Lyft/Uber) to the restaurant.
+
 Who's in?
+
 * Bob K
 * Shawna

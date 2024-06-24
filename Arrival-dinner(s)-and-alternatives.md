@@ -28,3 +28,16 @@ Who's in?
 
 * Bob K
 * Shawna
+
+# Unscheduled
+Casually researched ideas, within walking distance (Google Maps says "routes are mostly flat"):  
+(Someone would still need to contact the place (or OpenTable?), set a meet-up time in the lobby, and lead the excursion(s)).
+* [12 minute walk](https://www.google.com/maps/dir/Alexis+Park+Resort/The+Modern+Vegan,+700+E+Naples+Dr+%23111,+Las+Vegas,+NV+89119/@36.1068079,-115.1551788,17z/data=!3m1!4b1!4m14!4m13!1m5!1m1!1s0x80c8c44d3cb65ed9:0x930f198a2feee671!2m2!1d-115.1562516!2d36.1075771!1m5!1m1!1s0x80c8c5acf2500001:0xc55d039c062d7931!2m2!1d-115.1489621!2d36.1059477!3e2?entry=ttu)  [The Modern Vegan](https://tmvrestaurants.com/) - Minimalist vegan kitchen serving a large menu of creative plates for breakfast, lunch & brunch.
+* [ 7 minute walk](https://www.google.com/maps/dir/Alexis+Park+Resort/Hofbrauhaus+Las+Vegas,+Paradise+Road,+Las+Vegas,+NV/@36.107756,-115.1563393,17z/data=!3m1!4b1!4m14!4m13!1m5!1m1!1s0x80c8c44d3cb65ed9:0x930f198a2feee671!2m2!1d-115.1562516!2d36.1075771!1m5!1m1!1s0x80c8c452c9fb4771:0x2d8c22fabb85c27c!2m2!1d-115.1513476!2d36.1076661!3e2?entry=ttu)  [Hofbrauhaus Las Vegas](https://www.hofbrauhauslasvegas.com/) - Lively Oktoberfest atmosphere, with traditional German food & brews, communal tables & live music.
+* [ 8 minute walk](https://www.google.com/maps/dir/Alexis+Park+Resort/Ferraro's+Ristorante,+Parking+lot,+Paradise+Road,+Las+Vegas,+NV/@36.1083536,-115.1553345,18z/data=!3m1!4b1!4m14!4m13!1m5!1m1!1s0x80c8c44d3cb65ed9:0x930f198a2feee671!2m2!1d-115.1562516!2d36.1075771!1m5!1m1!1s0x80c8bfe10274fcf5:0xc069d4b4bd7f3276!2m2!1d-115.1518505!2d36.1091302!3e2?entry=ttu)  [Ferraro's Ristorante](https://www.ferraroslasvegas.com/) - Family-run mainstay offering homemade pastas and signature osso buco, plus a happy hour.
+* [ 9 minute walk](https://www.google.com/maps/place/Gangnam+Asian+BBQ+Dining/@36.1086357,-115.156052,17z/data=!4m23!1m16!4m15!1m6!1m2!1s0x80c8c44d3cb65ed9:0x930f198a2feee671!2sAlexis+Park+Resort!2m2!1d-115.1562516!2d36.1075771!1m6!1m2!1s0x80c8c452e7a9131d:0x1925b1ea7fa69d91!2sGangnam+Asian+BBQ+Dining,+Paradise+Road,+Las+Vegas,+NV!2m2!1d-115.1510844!2d36.1093258!3e2!3m5!1s0x80c8c452e7a9131d:0x1925b1ea7fa69d91!8m2!3d36.1093258!4d-115.1510844!16s%2Fg%2F12jsf5fzd?entry=ttu) [Gangnam Asian BBQ Dining](https://gan8nam.com/) - Polished eatery featuring Korean- & Japanese-style barbecue in a contemporary setting.
+
+# Fallback
+If you miss all the groups, see the [Local-Restaurants] page for counter service or takeaway. Consider announcing your intentions here for even that, or at least hang out in the lobby for 5 minutes with a hungry-hacker-aura about you; you might find someone to walk with you!
+
+

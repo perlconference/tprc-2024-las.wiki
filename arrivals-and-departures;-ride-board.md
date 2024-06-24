@@ -19,7 +19,7 @@
 * 10:05 BOS->LAS - [Mark Tyrrell](/tyrrminal) DL-497
 * 10:27 YYZ->LAS - [Ingy döt Net](/ingydotnet)
 * 13:30 RDM->LAS - [Gene Boggs](/ology)
-* ~~14:11~~ 17:26 JFK->LAS - [Matthew Persico](/matthewpersico) DL0807. Thanks, Delta. 🤦‍♂️
+* ~~14:11~~ ~~17:26~~ Sometime after 20:00 JFK->LAS - [Matthew Persico](/matthewpersico) DL0807. Thanks, Delta. 🤦‍♂️
 * 14:20 PGV->CLT->LAS - [Jason Crome](/cromedome) AA-2619
 * 18:55 MAN->ATL->LAS - [Dimitrios Kechagias](/dkechag) DL0711
 

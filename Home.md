@@ -17,6 +17,7 @@ This wiki is for planning things like social activities, BOFs, ad-hoc hackathons
 ## Wi-Fi information
 
 Network name: `Alexis.CC`
+
 Network password: `ALEXIS.Temp` (case sensitive)
 
 ## Pre-Conference Activities

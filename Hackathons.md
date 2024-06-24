@@ -1,4 +1,4 @@
-The first hackathon session starts at 9AM on Monday.
+The first hackathon session starts at 10AM on Monday.
 
 The hackathon room is in Apollo 7-8. It will be available Monday through Friday any time the conference is in session. All the Apollo rooms are "out the front door of the hotel, and to the left".
 

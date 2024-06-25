@@ -4,6 +4,6 @@ If you wish to organize a group to play a specific game, please list it below.
 
 ***
 
-* Jackbox Party Packs (brought by Daniel Mita)
+* [Jackbox Party Packs](https://www.jackboxgames.com/) (brought by Daniel Mita)
 
-* Spirit Island (digital version, brought by Daniel Mita)
+* [Spirit Island](https://boardgamegeek.com/boardgame/162886/spirit-island) (digital version, brought by Daniel Mita)

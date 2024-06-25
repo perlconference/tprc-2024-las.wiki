@@ -4,6 +4,6 @@ If you wish to organize a group to play a specific game, please list it below.
 
 ***
 
-* _Game_ (brought by _organizer_)
-  * _Participant_
-  * _Participant_
+* Jackbox Party Packs (brought by Daniel Mita)
+
+* Spirit Island (digital version, brought by Daniel Mita)

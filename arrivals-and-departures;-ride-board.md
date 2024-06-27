@@ -8,7 +8,6 @@
 ## Saturday June 22
 
 ## Sunday June 23
-* 10:53 IAH->LAS - [Todd Rinaldo](/toddr) UA-2010
 * 16:03 ATL->LAS - [Bruce Gray](/Util) and [Sarah Gray](/Sarah-T-Gray) DL0659
 * 21:07 PHL->LAS - [Walt Mankowski](/waltman) AA-655
 * 22:09 JFK->LAS - [E. Choroba](/choroba) DL-381
@@ -33,7 +32,6 @@
 * 09:25 LAS->JFK - [Matthew Persico](/matthewpersico) DL0333
 * 10:10 LAS->RDM - [Gene Boggs](/ology)
 * 11:28 LAS->LAX - [Daniel Mita](/m-dango) AA-1889
-* 18:56 LAS->IAH - [Todd Rinaldo](/toddr) UA-2678
 * 22:15 LAS->BOS - [Mark Tyrrell](/tyrrminal) DL-373
 * 23:09 LAS->PHL - [R Geoffrey Avery](/rgeoffrey) AA-1496 
 * 23:59 LAS->ATL->MAN - [Dimitrios Kechagias](/dkechag) B60948

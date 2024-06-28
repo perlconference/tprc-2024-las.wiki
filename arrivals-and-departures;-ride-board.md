@@ -37,6 +37,7 @@
 * 23:59 LAS->ATL->MAN - [Dimitrios Kechagias](/dkechag) B60948
 
 ## Saturday June 29
+* 13:55 LAS->SFO - [W. Michels](/jubilatious1) UA2010
 * 16:10 LAS->AMS - [E. Choroba](/choroba) DL-9670
 
 ## Tuesday July 2

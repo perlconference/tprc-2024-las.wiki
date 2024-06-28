@@ -3,4 +3,5 @@
 
 * [Structure Based Structuring of Unstructured Data](http://www.rabbitfarm.com/slides/slide_tprc_2024.pdf)
 * [Supporting Universal Dependencies in Tree Editor TrEd](https://e-choroba.eu/24-tred)
-* [ASGS - Building a Storm Surge Forecasting System That Saves Lives ](https://github.com/oodler577/science-perl-2024-ASGS/blob/master/SoftwareArchitecture2024.pdf) [[AGS GitHub repo](https://github.com/StormSurgeLive/asgs)][[CERA Live - surge tracking](https://cera.coastalrisk.live/)]
+* [ASGS - Building a Storm Surge Forecasting System That Saves Lives ](https://github.com/oodler577/science-perl-2024-ASGS/blob/master/SoftwareArchitecture2024.pdf) [[AGS GitHub repo](https://github.com/StormSurgeLive/asgs)] [[CERA Live - surge tracking](https://cera.coastalrisk.live/)]
+* [Intermediate OpenMP for Perl Programmers](https://github.com/Perl-OpenMP/The-Perl-Conference-2024-OpenMP/blob/master/Intermediate%20OpenMP%20TPRC%202024.pdf) [[video](https://www.youtube.com/watch?v=_pzG5DerDT0&list=PLA9_Hq3zhoFw6patag2gZcDjpugDLBStL&index=5)] [[example code](https://github.com/Perl-OpenMP/The-Perl-Conference-2024-OpenMP)]

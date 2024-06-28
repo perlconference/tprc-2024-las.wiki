@@ -1,5 +1,6 @@
 * [Retro Modern: TinyNES and Perl](https://alienfile.org/slides/tinynes) [@plicease](https://github.com/plicease)
 * [Two Big Bindings and a Little Binding: Perl Bindings 201](https://alienfile.org/slides/perl-bindings-201/) [@plicease](https://github.com/plicease)
+* [Raku Next Steps: Hyperactive Metang](https://tprc2024.sched.com/event/1dGrO/raku-next-steps-hyperactive-metang) , just above the Attendee list at the bottom of the page , or on [Speakerdeck](https://speakerdeck.com/util/raku-for-intermediate-ep1-tprc-2024/)
 
 * [Structure Based Structuring of Unstructured Data](http://www.rabbitfarm.com/slides/slide_tprc_2024.pdf)
 * [Supporting Universal Dependencies in Tree Editor TrEd](https://e-choroba.eu/24-tred)

@@ -32,6 +32,7 @@
 * 09:25 LAS->JFK - [Matthew Persico](/matthewpersico) DL0333
 * 10:10 LAS->RDM - [Gene Boggs](/ology)
 * 11:28 LAS->LAX - [Daniel Mita](/m-dango) AA-1889
+* 15:15 LAS->YYZ - [Alex Beamish](/talexb) WJA-1115
 * 22:15 LAS->BOS - [Mark Tyrrell](/tyrrminal) DL-373
 * 23:09 LAS->PHL - [R Geoffrey Avery](/rgeoffrey) AA-1496 
 * 23:59 LAS->ATL->MAN - [Dimitrios Kechagias](/dkechag) B60948
